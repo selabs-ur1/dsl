@@ -1,0 +1,14 @@
+// Ce fichier contient volontairement des erreurs de validation.
+let void entry () {
+    var number Total = double(2, 3)   // camelCase + mauvais nombre d'arguments
+    return 5                          // entry ne renvoie rien
+}
+
+let number double(number x) {
+    Forward x in cm 
+    return true        // double renvoie un number, pas un boolean : erreur
+}
+
+let void stop() {
+    return 2                     // une fonction void ne renvoie rien
+}
